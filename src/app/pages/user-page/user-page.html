@@ -1,0 +1,36 @@
+
+<div class="container">
+  <h2 style="margin-left: 450px;"><strong> Random User </strong></h2>
+
+<div class="row" style="margin-left: 400px;">
+     @for (item of users; track $index) {
+    <div class="col">
+   
+<div class="card" style="width: 18rem;">
+  <img src={{item.picture.large}} class="card-img-top" alt="...">
+  <div class="card-body" >
+    <h5 class="card-title text-center" ><b>{{item.name.first}}</b></h5>
+    <p class="card-text text-center">{{item.gender}}</p>
+    <a href="#" class="btn btn-primary w-100" (click)="getUser()">click</a>
+  </div>
+</div>
+ </div>
+}
+</div>
+</div>
+<style>
+     .container {  
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: 'Segoe UI', sans-serif;
+}
+/* .card {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  margin-top: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  margin-left: 500px;
+}  */
+</style>
